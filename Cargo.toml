@@ -1,0 +1,10 @@
+[package]
+name = "rn"
+version = "0.1.0"
+edition = "2021"
+description = "Batch rename files with pattern matching."
+keywords = ["rename", "batch", "files", "pattern"]
+categories = ["command-line-interface"]
+license = "MIT"
+
+[dependencies]
